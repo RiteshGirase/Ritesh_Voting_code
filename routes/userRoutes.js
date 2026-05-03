@@ -122,4 +122,5 @@ router.put('/profile/password', jwtAuthMiddleware, async (req, res) => {
     }
 });
 
+//export of the user router
 module.exports = router;
